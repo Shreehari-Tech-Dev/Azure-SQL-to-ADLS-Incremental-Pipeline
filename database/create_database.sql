@@ -1,5 +1,4 @@
--- 1. Create the database if it doesn't exist (On-Prem / Managed Instance)
--- Note: In Azure SQL Database, create the DB first, switch to it, and start from the CREATE TABLE blocks.
+
 IF NOT EXISTS (SELECT name FROM sys.databases WHERE name = N'RetailOperationsDB')
 BEGIN
     CREATE DATABASE RetailOperationsDB;
@@ -9,7 +8,6 @@ GO
 USE RetailOperationsDB;
 GO
 
--- 2. Create Customers table
 IF OBJECT_ID(N'dbo.Customers', N'U') IS NULL
 BEGIN
     CREATE TABLE dbo.Customers
@@ -26,7 +24,6 @@ BEGIN
 END
 GO
 
--- 3. Create Products table
 IF OBJECT_ID(N'dbo.Products', N'U') IS NULL
 BEGIN
     CREATE TABLE dbo.Products
@@ -45,7 +42,6 @@ BEGIN
 END
 GO
 
--- 4. Create Orders table
 IF OBJECT_ID(N'dbo.Orders', N'U') IS NULL
 BEGIN
     CREATE TABLE dbo.Orders
@@ -64,7 +60,6 @@ BEGIN
 END
 GO
 
--- 5. Create OrderDetails table
 IF OBJECT_ID(N'dbo.OrderDetails', N'U') IS NULL
 BEGIN
     CREATE TABLE dbo.OrderDetails
@@ -88,7 +83,6 @@ BEGIN
 END
 GO
 
--- 6. Create WatermarkControl table
 IF OBJECT_ID(N'dbo.WatermarkControl', N'U') IS NULL
 BEGIN
     CREATE TABLE dbo.WatermarkControl
