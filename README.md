@@ -1,0 +1,1 @@
+# Azure-SQL-to-ADLS-Incremental-Pipeline
