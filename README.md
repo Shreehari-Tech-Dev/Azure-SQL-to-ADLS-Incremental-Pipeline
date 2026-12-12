@@ -20,8 +20,8 @@ Detailed technical documentation is maintained throughout the implementation.
 | 03 | Azure Infrastructure | Completed |
 | 04 | Integration Runtime | Completed |
 | 05 | Linked Services | Completed |
-| 06 | Dataset Configuration | In Progress |
-| 07 | Full Load Pipeline | Upcoming |
+| 06 | Dataset Configuration | Completed |
+| 07 | Full Load Pipeline | In Progress |
 | 08 | Incremental Load Pipeline | Upcoming |
 | 09 | Watermark Management | Upcoming |
 | 10 | Monitoring and Error Handling | Upcoming |
